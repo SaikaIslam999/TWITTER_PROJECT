@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit tweet</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+        <div class="navbar">
+      <div class="logo">Twitter Clone</div>
+
+      <div class="nav-links">
+        <a href="/users">Home</a>
+        <a href="/users/new">Create Tweet</a>
+      </div>
+
+      <button class="toggle" onclick="document.body.classList.toggle('dark')">
+        Toggle Dark
+      </button>
+    </div>
+    <h2>Edit your tweet</h2>
+    <p>Tweet id : <%= tweet.id %></p>
+    <p>Tweet username : @<%= tweet.username %></p>
+    <form method="post" action="/users/<%=tweet.id%>?_method=PATCH">
+        <textarea rows="10" cols="35" name="content"><%= tweet.content %></textarea>
+        <button>Submit</button>
+    </form>
+</body>
+</html>

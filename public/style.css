@@ -1,0 +1,208 @@
+/* ---------- GLOBAL ---------- */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Light + Dark Theme */
+:root{
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --text:#0f1419;
+  --sub:#536471;
+  --border:#e6ecf0;
+  --blue:#1da1f2;
+}
+
+/* Dark Mode Class */
+.dark{
+  --bg:#0f1419;
+  --card:#15202b;
+  --text:#e7e9ea;
+  --sub:#8b98a5;
+  --border:#253341;
+}
+
+body{
+  background:var(--bg);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:25px;
+  transition:0.3s ease;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar{
+  width:100%;
+  max-width:900px;
+  padding:12px 18px;
+  border-radius:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:var(--card);
+  border:1px solid var(--border);
+  margin-bottom:20px;
+  box-shadow:0 3px 12px rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-size:20px;
+  font-weight:800;
+  color:var(--blue);
+}
+
+.nav-links a{
+  margin-left:16px;
+  text-decoration:none;
+  color:var(--blue);
+  font-weight:600;
+}
+
+/* Dark mode toggle */
+.toggle{
+  border:1px solid var(--border);
+  padding:6px 14px;
+  border-radius:20px;
+  background:none;
+  color:var(--text);
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.toggle:hover{
+  background:rgba(29,161,242,0.1);
+}
+
+/* ---------- TITLES ---------- */
+h1,h2{
+  color:var(--text);
+  margin-bottom:12px;
+}
+
+/* ---------- TWEET CARD ---------- */
+.tweet{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:18px 20px;
+  width:600px;
+  max-width:95%;
+  margin:10px 0;
+  box-shadow:0 2px 12px rgba(0,0,0,0.08);
+  transition:0.25s ease;
+}
+
+.tweet:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 22px rgba(0,0,0,0.12);
+}
+
+/* username */
+.user{
+  color:var(--text);
+  font-weight:700;
+  font-size:16px;
+  margin-bottom:6px;
+}
+
+/* content */
+.tweet h4{
+  color:var(--text);
+  font-weight:400;
+  line-height:1.45;
+}
+
+/* ---------- LINKS ---------- */
+a{
+  color:var(--blue);
+  text-decoration:none;
+  margin-right:12px;
+  font-size:14px;
+}
+
+a:hover{
+  text-decoration:underline;
+}
+
+/* ---------- BUTTONS ---------- */
+button{
+  border:1px solid var(--border);
+  background:var(--card);
+  color:var(--text);
+  padding:7px 12px;
+  border-radius:20px;
+  cursor:pointer;
+  font-size:14px;
+  transition:0.2s ease;
+}
+
+button:hover{
+  background:rgba(255,0,0,0.1);
+}
+
+/* Submit Buttons */
+form button{
+  margin-top:10px;
+  background:var(--blue);
+  color:white;
+  border:none;
+  font-weight:600;
+}
+
+form button:hover{
+  opacity:0.9;
+}
+
+/* ---------- INPUTS ---------- */
+input, textarea{
+  width:600px;
+  max-width:95%;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  outline:none;
+  font-size:15px;
+  resize:none;
+  background:var(--card);
+  color:var(--text);
+}
+
+input:focus,
+textarea:focus{
+  border-color:var(--blue);
+}
+
+/* ---------- WRAPPERS ---------- */
+.page,
+.detail-page,
+.edit-page,
+.new-page{
+  width:600px;
+  max-width:95%;
+}
+
+p{
+  color:var(--sub);
+  font-size:14px;
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media(max-width:720px){
+
+  body{
+    padding:12px;
+  }
+
+  .navbar{
+    border-radius:12px;
+  }
+
+  .tweet{
+    padding:14px 15px;
+  }
+}
+

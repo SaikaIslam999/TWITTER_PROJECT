@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post in Detail</title>
+    <link rel="stylesheet", href="/style.css">
+</head>
+<body>
+        <div class="navbar">
+      <div class="logo">Twitter Clone</div>
+
+      <div class="nav-links">
+        <a href="/users">Home</a>
+        <a href="/users/new">Create Tweet</a>
+      </div>
+
+      <button class="toggle" onclick="document.body.classList.toggle('dark')">
+        Toggle Dark
+      </button>
+    </div>
+    <h2>Here is your tweet in detail</h2>
+    <p>Tweet id : <%= tweet.id %></p>
+    <div class="tweet">
+        <h3 class="user">@<%=tweet.username%></h3>
+        <h4><%=tweet.content%></h4>
+    </div>
+</body>
+</html>

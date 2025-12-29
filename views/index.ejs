@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Posts</title>
+    <link rel="stylesheet", href="/style.css">
+</head>
+<body>
+      <div class="navbar">
+      <div class="logo">Twitter Clone</div>
+
+      <div class="nav-links">
+        <a href="/users">Home</a>
+        <a href="/users/new">Create Tweet</a>
+      </div>
+
+      <button class="toggle" onclick="document.body.classList.toggle('dark')">
+        Toggle Dark
+      </button>
+    </div>
+    <h1>Twitter Tweets</h1>
+    <% for(tweet of tweets) { %>
+        <div class="tweet">
+            <h3 class="user">@<%= tweet.username %></h3>
+            <h4><%= tweet.content %></h4>
+            <br>
+            <a href="http://localhost:8080/users/<%=tweet.id%>">See in Detail</a>
+            <a href="http://localhost:8080/users/<%=tweet.id%>/edit">Edit</a>
+            <form method="post" action="/users/<%=tweet.id%>?_method=DELETE">
+                <button>Delete Tweet</button>
+            </form>
+        </div>
+   <% } %>
+   <!-- <a href="http://localhost:8080/users/new">Create New Post</a> -->
+</body>
+</html>
+
+
+
